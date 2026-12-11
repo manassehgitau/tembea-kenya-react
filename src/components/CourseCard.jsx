@@ -1,11 +1,12 @@
 // import React from 'react'
 
-const CourseCard = () => {
+const CourseCard = ({course, isFeatured=false}) => { // course -> json and is featured is bool
   return (
     <div>
-        <p>Mombasa</p>
-        <img src="/mombasa.png" alt="An \image of fort Jesus" />
-        <p>Lorem Ipsum is simply dummy text of the printing and typesetting industry. </p>
+        {isFeatured && <p>Featured Course</p>}
+        <p>{course.title}</p>
+        <img src={course.image} alt="An \image of fort Jesus" />
+        <p>{course.description} </p>
     </div>
   )
 }
